@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.venv/
+.DS_Store
+.idea/
+.vscode/
+results/
+*.db
+*.db-*
+*.sqlite*
+.env
+.env.*
+[Rr][Ee][Aa][Dd][Mm][Ee]*
+*.pdf
+*.doc*
+*.ppt*
+*.zip

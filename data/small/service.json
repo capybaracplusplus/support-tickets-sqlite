@@ -1,0 +1,45 @@
+{
+  "departments": {
+    "1": "Бухгалтерия",
+    "2": "Склад"
+  },
+  "categories": {
+    "1": "Сеть",
+    "2": "Почта",
+    "3": "Печать"
+  },
+  "agents": {
+    "1": "Анна Лебедева",
+    "2": "Илья Волков"
+  },
+  "logs": [
+    {
+      "ref": "SD-0001",
+      "operator": 1,
+      "started": "2026-12-01 09:10",
+      "finished": "2026-12-01 09:40",
+      "minutes": 15
+    },
+    {
+      "ref": "SD-0002",
+      "operator": 2,
+      "started": "2026-12-01 10:10",
+      "finished": "2026-12-01 11:20",
+      "minutes": 30
+    },
+    {
+      "ref": "SD-0003",
+      "operator": null,
+      "started": null,
+      "finished": null,
+      "minutes": null
+    },
+    {
+      "ref": "SD-0004",
+      "operator": 1,
+      "started": "2026-12-01 12:10",
+      "finished": null,
+      "minutes": null
+    }
+  ]
+}
